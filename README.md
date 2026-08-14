@@ -38,7 +38,11 @@ Contains the principal command-line instructions used for the final phylogenetic
 
 - `core_phylogeny_commands.sh` — core commands for MAFFT alignment, ClipKIT trimming and IQ-TREE2 phylogenetic inference.
 
-Additional scripts are included only where custom code was used to generate reported derived outputs.
+### `scripts/`
+
+Contains custom Python scripts used for derived sequence analyses.
+
+- `score_final_pseudo_catalytic_network_v2.py` — maps the nine CPSF73 catalytic-equivalent positions through the final alignment and scores catalytic-network conservation across the pseudo branch.
 
 ## Software
 
